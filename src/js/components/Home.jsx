@@ -6,10 +6,10 @@ import Footer from "./Footer";
 
 const Home = () => {
     const cards = [
-        { title: "Pool", text: "Some quick example text to build on the card title.", img: "https://files.hellolanding.com/file_server/Property/36985/images/29772707/2%20Cropped%20(1).png?width=960&height=960" },
-        { title: "Leasing Lobby", text: "Some quick example text to build on the card title.", img: "https://photos.zillowstatic.com/fp/fc828fee6b43add93db25e76bcc4171a-uncropped_scaled_within_1536_1152.webp" },
-        { title: "Kitchen features", text: "Some quick example text to build on the card title.", img: "https://photos.zillowstatic.com/fp/cc0b69a5fb97950191c77474d4493c06-uncropped_scaled_within_1536_1152.webp" },
-        { title: "Bedroom", text: "Some quick example text to build on the card title.", img: "https://photos.zillowstatic.com/fp/654b163e38712847cdea62fe57857e0f-uncropped_scaled_within_1536_1152.webp" }
+        { title: "Pool", text: "Our rooftop pool offers the best views in he city.", img: "https://files.hellolanding.com/file_server/Property/36985/images/29772707/2%20Cropped%20(1).png?width=960&height=960" },
+        { title: "Leasing Lobby", text: "Come in and become part of our community.", img: "https://photos.zillowstatic.com/fp/fc828fee6b43add93db25e76bcc4171a-uncropped_scaled_within_1536_1152.webp" },
+        { title: "Kitchen features", text: "The beautiful finishes in our kitchen create a tryly specail space.", img: "https://photos.zillowstatic.com/fp/cc0b69a5fb97950191c77474d4493c06-uncropped_scaled_within_1536_1152.webp" },
+        { title: "Bedroom", text: "Its not just a room - Its your personal relaxation spa.", img: "https://photos.zillowstatic.com/fp/654b163e38712847cdea62fe57857e0f-uncropped_scaled_within_1536_1152.webp" }
     ];
 
     return (
